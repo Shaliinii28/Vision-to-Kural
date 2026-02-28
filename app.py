@@ -17,6 +17,7 @@ The app:
   8. Is mobile-responsive and accessible.
 """
 
+import utils.session
 import logging
 import sys
 import os
