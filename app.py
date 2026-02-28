@@ -18,6 +18,7 @@ No Sarvam-2B is loaded at runtime — its work is pre-baked
 into the FAISS index. Only CLIP runs live.
 """
 
+import utils.session
 import logging
 import sys
 import os
